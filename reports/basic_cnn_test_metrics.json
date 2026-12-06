@@ -1,0 +1,10 @@
+{
+  "model": "BasicCNN",
+  "checkpoint_epoch": 20,
+  "test_samples": 5700,
+  "accuracy": 0.20491228070175438,
+  "macro_precision": 0.19319766960825951,
+  "macro_recall": 0.20491228070175438,
+  "macro_f1": 0.18699612073405064,
+  "top5_accuracy": 0.5112280701754386
+}

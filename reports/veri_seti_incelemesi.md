@@ -212,3 +212,4 @@ Bir batch için elde edilen sonuçlar:
 Böylece görüntülerin ön işleme dönüşümlerinden geçirilerek model eğitimine uygun Tensor biçiminde yüklenebildiği gösterilmiştir.
 
 Bu aşamada herhangi bir derin öğrenme modeli eğitilmemiştir. Model mimarilerinin oluşturulması ve eğitilmesi sonraki proje aşamalarında gerçekleştirilecektir.
+

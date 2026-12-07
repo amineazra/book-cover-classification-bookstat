@@ -1,0 +1,11 @@
+{
+  "model": "ResNet50",
+  "training_method": "Transfer Learning + Fine-tuning",
+  "test_samples": 5700,
+  "checkpoint_epoch": 3,
+  "accuracy": 0.2849122807017544,
+  "macro_precision": 0.28144881585261433,
+  "macro_recall": 0.2849122807017544,
+  "macro_f1": 0.27910761420902896,
+  "top5_accuracy": 0.6087719298245614
+}

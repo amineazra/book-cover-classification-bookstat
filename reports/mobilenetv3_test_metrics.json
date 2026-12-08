@@ -1,0 +1,12 @@
+{
+  "model": "MobileNetV3-Large",
+  "training_method": "Transfer Learning + Fine-tuning",
+  "test_samples": 5700,
+  "checkpoint_epoch": 3,
+  "parameters": 4240462,
+  "accuracy": 0.26982456140350874,
+  "macro_precision": 0.26778491110660524,
+  "macro_recall": 0.26982456140350874,
+  "macro_f1": 0.26404650558127934,
+  "top5_accuracy": 0.5878947368421052
+}

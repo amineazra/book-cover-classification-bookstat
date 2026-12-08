@@ -1,0 +1,12 @@
+{
+  "model": "EfficientNet-B0",
+  "training_method": "Transfer Learning + Fine-tuning",
+  "test_samples": 5700,
+  "checkpoint_epoch": 5,
+  "parameters": 4045978,
+  "accuracy": 0.2770175438596491,
+  "macro_precision": 0.26390010873688957,
+  "macro_recall": 0.2770175438596491,
+  "macro_f1": 0.2657562130219982,
+  "top5_accuracy": 0.5912280701754385
+}

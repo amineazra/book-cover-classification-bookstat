@@ -1,0 +1,11 @@
+{
+  "model": "MLP",
+  "test_samples": 5700,
+  "checkpoint_epoch": 8,
+  "parameters": 1583198,
+  "accuracy": 0.05912280701754386,
+  "macro_precision": 0.06454986757661497,
+  "macro_recall": 0.05912280701754387,
+  "macro_f1": 0.02873677252722002,
+  "top5_accuracy": 0.23
+}
